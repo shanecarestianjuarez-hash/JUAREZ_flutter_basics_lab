@@ -1,0 +1,20 @@
+Activity 1
+
+
+
+
+
+
+
+
+Activity 2
+
+build() called: 3 glasses
+build() called: 2 glasses
+build() called: 1 glasses
+
+
+Activity 3
+
+When I remove Expanded from one StatBox, that box no longer shares the available row width equally with the other boxes. Its width depends on its content and padding. The other three boxes still use Expanded and share the remaining available space. If the row becomes too wide, a RenderFlex overflow error may occur.
+
